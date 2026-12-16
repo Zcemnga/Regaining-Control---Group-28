@@ -21,8 +21,8 @@ const int clickPin  = A0;   // rectified EMG from the click circuit
 const int switchPin = 2;    // mouse ON/OFF switch to GND
 
 // thresholds in ADC counts (0-1023): set these from your signal
-const float CLICK_ON  = 200;  // envelope above this -> press
-const float CLICK_OFF = 150;  // envelope below this -> release
+const float CLICK_ON  = 25;  // envelope above this -> press
+const float CLICK_OFF = 20;  // envelope below this -> release
 
 float clickEnv = 0;             // smoothed EMG (envelope)
 unsigned long lastSample = 0;   // time of the last sample (us)

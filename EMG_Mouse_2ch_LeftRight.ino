@@ -24,8 +24,8 @@ const int rightPin  = A2;   // rectified EMG from the right circuit
 const int switchPin = 2;    // mouse ON/OFF switch to GND
 
 // thresholds in ADC counts (0-1023): set these from your signal
-const float LEFT_ON  = 200;
-const float RIGHT_ON = 200;
+const float LEFT_ON  = 50;
+const float RIGHT_ON = 50;
 
 int range = 5;              // pixels per move (every 10 ms = 500 pixels/s)
 

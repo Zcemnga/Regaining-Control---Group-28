@@ -25,10 +25,10 @@ const int downPin   = A4;
 const int switchPin = 2;    // mouse ON/OFF switch to GND
 
 // thresholds in ADC counts (0-1023): set these from your signal
-const float CLICK_ON  = 200;  // press
-const float CLICK_OFF = 150;  // release (a bit lower than CLICK_ON)
-const float LEFT_ON   = 200;
-const float RIGHT_ON  = 200;
+const float CLICK_ON  = 25;  // press
+const float CLICK_OFF = 20;  // release (a bit lower than CLICK_ON)
+const float LEFT_ON   = 50;
+const float RIGHT_ON  = 50;
 const float UP_ON     = 200;
 const float DOWN_ON   = 200;
 
